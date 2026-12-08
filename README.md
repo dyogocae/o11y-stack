@@ -8,3 +8,6 @@ Repositório de referência para o lab da aula de Observabilidade.
 | `aula-2/grafana/dashboards/golden-signals.json` | Dashboard dos 4 golden signals para o Grafana |
 
 O passo a passo está em [gersoncarneiro.dev/obs-aulas](https://gersoncarneiro.dev/obs-aulas/).
+
+Na raiz do repositório, execute `docker compose up --build -d` para iniciar a stack.
+O `compose.yaml` usa os arquivos de configuração e a aplicação em `aula-2/`.
